@@ -83,6 +83,8 @@ Route optimization identifies the shortest and most cost-effective delivery path
 Digital payment is processed securely.
 Produce is delivered directly to buyers.
 
+<img width="925" height="1600" alt="image" src="https://github.com/user-attachments/assets/5db26254-501c-4294-b70a-86a66366d3eb" />
+
 Workflow:
 
 Farmer/FPO → Product Listing → AI Demand Forecasting → Buyer Order → Route Optimization → Payment Processing → Delivery → Feedback & Analytics
@@ -104,7 +106,6 @@ Provide training and onboarding programs for farmers.
 Continuously improve AI models using real-time market data.
 Implement secure payment and verification mechanisms.
 
-<img width="925" height="1600" alt="image" src="https://github.com/user-attachments/assets/5db26254-501c-4294-b70a-86a66366d3eb" />
 
 ## Impact and Benefits
 Impact on Target Audience
